@@ -4,8 +4,8 @@
 # The file is the manifest that the dependency graph of the repository uses,
 # it is the reason the dependencies of a pull request can be reviewed.
 certifi==2026.11.20
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
 docker==7.2.0
-idna==3.20
+idna==3.21
 requests==2.34.2
 urllib3==2.8.0
